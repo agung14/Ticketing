@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Work\\Maybank\\Questionnaire.UI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D290A4E-5DBD-4817-A7DC-418818426B5B}|Questionnaire.UI\\Questionnaire.UI.csproj|c:\\work\\maybank\\questionnaire.ui\\questionnaire.ui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D290A4E-5DBD-4817-A7DC-418818426B5B}|Questionnaire.UI\\Questionnaire.UI.csproj|solutionrelative:questionnaire.ui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D290A4E-5DBD-4817-A7DC-418818426B5B}|Questionnaire.UI\\Questionnaire.UI.csproj|c:\\work\\maybank\\questionnaire.ui\\questionnaire.ui\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D290A4E-5DBD-4817-A7DC-418818426B5B}|Questionnaire.UI\\Questionnaire.UI.csproj|solutionrelative:questionnaire.ui\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D290A4E-5DBD-4817-A7DC-418818426B5B}|Questionnaire.UI\\Questionnaire.UI.csproj|c:\\work\\maybank\\questionnaire.ui\\questionnaire.ui\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D290A4E-5DBD-4817-A7DC-418818426B5B}|Questionnaire.UI\\Questionnaire.UI.csproj|solutionrelative:questionnaire.ui\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D290A4E-5DBD-4817-A7DC-418818426B5B}|Questionnaire.UI\\Questionnaire.UI.csproj|c:\\work\\maybank\\questionnaire.ui\\questionnaire.ui\\service\\orchestractionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D290A4E-5DBD-4817-A7DC-418818426B5B}|Questionnaire.UI\\Questionnaire.UI.csproj|solutionrelative:questionnaire.ui\\service\\orchestractionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrchestractionService.cs",
+              "DocumentMoniker": "C:\\Work\\Maybank\\Questionnaire.UI\\Questionnaire.UI\\Service\\OrchestractionService.cs",
+              "RelativeDocumentMoniker": "Questionnaire.UI\\Service\\OrchestractionService.cs",
+              "ToolTip": "C:\\Work\\Maybank\\Questionnaire.UI\\Questionnaire.UI\\Service\\OrchestractionService.cs",
+              "RelativeToolTip": "Questionnaire.UI\\Service\\OrchestractionService.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAIA+wOgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T09:35:30.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Work\\Maybank\\Questionnaire.UI\\Questionnaire.UI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Questionnaire.UI\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Work\\Maybank\\Questionnaire.UI\\Questionnaire.UI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Questionnaire.UI\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAADEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-26T13:41:15.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Work\\Maybank\\Questionnaire.UI\\Questionnaire.UI\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Questionnaire.UI\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Work\\Maybank\\Questionnaire.UI\\Questionnaire.UI\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Questionnaire.UI\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T09:35:30.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Work\\Maybank\\Questionnaire.UI\\Questionnaire.UI\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Questionnaire.UI\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Work\\Maybank\\Questionnaire.UI\\Questionnaire.UI\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Questionnaire.UI\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAGoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-22T10:28:59.371Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

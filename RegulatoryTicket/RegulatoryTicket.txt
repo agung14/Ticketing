@@ -1,0 +1,2 @@
+﻿C:\Work\BTN\RegulatoryTicket\RegulatoryTicket\RegulatoryTicket.csproj : error  : The project file could not be loaded. Could not find a part of the path 'C:\Work\BTN\RegulatoryTicket\RegulatoryTicket\RegulatoryTicket.csproj'.  C:\Work\BTN\RegulatoryTicket\RegulatoryTicket\RegulatoryTicket.csproj
+
